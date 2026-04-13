@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1009610522795",
+    "project_id": "smarthomesystem-8cedb",
+    "storage_bucket": "smarthomesystem-8cedb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1009610522795:android:2cf74576c126fad464f7ee",
+        "android_client_info": {
+          "package_name": "com.smarthomesystem.smarthome"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDa23_p5x_Ev3wGZu3qxlHN3YsSAUUYDng"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
